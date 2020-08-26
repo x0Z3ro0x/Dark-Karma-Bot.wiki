@@ -1,6 +1,6 @@
 # Getting Started
 
-Welcome to the Dark-Karma-Bot wiki! I hope to answer any questions you may have.
+Welcome to the Dark-Karma-Bot wiki! I hope to answer any questions you may have. If you would like more personal help, feel free to join our [discord server](https://discord.gg/vZ7KMAe).
 
 # Downloading the Bot
 
