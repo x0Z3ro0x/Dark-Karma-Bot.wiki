@@ -50,4 +50,4 @@ Now paste the link into your browser and press enter. This will log you into Dis
 
 Congratulations
 -
-That's all for getting the bot setup and invited to your server. Now head over the the next section to see how to add your token to an auth.json file as well as how to host your new bot 24/7, or just whenever you feel like hosting it.
+That's all for getting the bot setup and invited to your server. Now head over the the [next section](https://github.com/x0Z3ro0x/Dark-Karma-Bot/wiki/Setup-Part-2) to see how to add your token to an auth.json file as well as how to host your new bot 24/7, or just whenever you feel like hosting it.
